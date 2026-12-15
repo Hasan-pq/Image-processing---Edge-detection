@@ -1,0 +1,2 @@
+Önümüzdeki süreçlerde geriye kalan tüm adımların bitmesi ve bu filtrelerin tamamen çalışır hale getirilip
+ bir problem üzerinde denenmesi ve hangi filtrenin problem çözümü için uygun olduğunun tespiti.
